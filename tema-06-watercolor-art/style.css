@@ -1,0 +1,95 @@
+﻿/* ================================================================
+   TEMA 06: WATERCOLOR ART
+   Soft blue pastels, artistic watercolor wash, airy & artistic
+   ================================================================ */
+
+:root {
+  --bg: #f5f9fc;
+  --bg2: #edf3f8;
+  --surface: rgba(124, 165, 196, 0.05);
+  --border: rgba(124, 165, 196, 0.1);
+  --text: #2a3a4a;
+  --text2: #6a8090;
+  --text3: #9ab0c0;
+  --accent: #7ca5c4;
+  --accent2: #5a8aaa;
+  --accent-rgb: 124, 165, 196;
+  --font: 'Poppins', sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-script: 'Caveat', cursive;
+  --radius: 20px;
+  --radius-sm: 12px;
+  --cover-bg: linear-gradient(180deg, #f0f6fb 0%, #dde8f2 40%, #cddae8 100%);
+  --cover-pattern: radial-gradient(ellipse at 30% 70%, rgba(124,165,196,0.06) 0%, transparent 50%),
+                   radial-gradient(ellipse at 70% 30%, rgba(90,138,170,0.05) 0%, transparent 50%),
+                   radial-gradient(ellipse at 50% 50%, rgba(150,180,210,0.03) 0%, transparent 60%);
+  --nav-bg: rgba(245, 249, 252, 0.92);
+  --nav-border: rgba(124, 165, 196, 0.08);
+  --lightbox-bg: rgba(42, 58, 74, 0.95);
+}
+
+body { background: var(--bg); }
+
+/* Script font override — Caveat for playful watercolor feel */
+.cover-names, .couple-nick, .hero-names, .footer-couple {
+  font-family: 'Caveat', cursive;
+  font-weight: 600;
+}
+.cover-names { font-size: clamp(2.5rem, 9vw, 4rem); }
+.hero-names { font-size: clamp(2.2rem, 8vw, 3.5rem); }
+
+/* Sections */
+.ws-hero { background: linear-gradient(180deg, var(--bg2), var(--bg)); }
+.ws-couple { background: var(--bg2); }
+.ws-timeline { background: var(--bg2); }
+.ws-footer { background: var(--bg2); border-top-color: rgba(124,165,196,0.08); }
+
+/* Cards — rounded, soft */
+.event-card, .story-card, .rsvp-form, .wish-card, .gift-acc {
+  background: rgba(255,255,255,0.75);
+  border-color: rgba(124,165,196,0.08);
+  box-shadow: 0 2px 16px rgba(124,165,196,0.06);
+  border-radius: 20px;
+}
+.cd-box {
+  background: rgba(255,255,255,0.7);
+  border-color: rgba(124,165,196,0.1);
+  border-radius: 16px;
+}
+
+/* Couple */
+.couple-photo { border-color: rgba(124,165,196,0.25); box-shadow: 0 6px 28px rgba(124,165,196,0.1); }
+
+/* Buttons */
+.rsvp-btn { background: var(--accent); color: #fff; border-radius: 20px; }
+.cover-btn:hover, .gift-toggle-btn:hover, .event-map-btn:hover { color: #fff; }
+.music-btn { background: var(--accent); color: #fff; }
+
+/* Forms */
+.f-group input, .f-group select, .f-group textarea {
+  background: rgba(245,249,252,0.8);
+  border-color: rgba(124,165,196,0.12);
+  border-radius: 12px;
+}
+
+/* Gallery — rounded corners */
+.gallery-item { border-radius: 16px; }
+
+/* Story */
+.story-dot { box-shadow: 0 0 0 4px rgba(124,165,196,0.12); border-color: var(--bg); }
+.tl-dot { border-color: var(--bg2); }
+
+/* Cover ornament */
+.cover-ornament { opacity: 0.3; letter-spacing: 14px; }
+
+/* == BG PHOTO: Single couple, soft watercolor == */
+.cover-bg-img { opacity: 0.25; filter: blur(1px) saturate(0.85); }
+.cover-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(240,244,248,0.45) 0%, rgba(189,212,232,0.6) 100%);
+}
+.hero-bg-img { opacity: 0.2; filter: blur(1px) saturate(0.85); }
+.hero-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at center, rgba(230,240,248,0.35) 0%, rgba(240,244,248,0.72) 70%);
+}

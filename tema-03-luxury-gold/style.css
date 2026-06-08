@@ -1,0 +1,108 @@
+﻿/* ================================================================
+   TEMA 03: LUXURY GOLD
+   Black & gold, bold serif, royal premium dark mode
+   ================================================================ */
+
+:root {
+  --bg: #0a0a0a;
+  --bg2: #111111;
+  --surface: rgba(201, 161, 74, 0.04);
+  --border: rgba(201, 161, 74, 0.12);
+  --text: #f0ece6;
+  --text2: #8a8273;
+  --text3: #5a5548;
+  --accent: #c9a14a;
+  --accent2: #e6c77b;
+  --accent-rgb: 201, 161, 74;
+  --font: 'Poppins', sans-serif;
+  --font-display: 'Cinzel', 'Playfair Display', serif;
+  --font-script: 'Great Vibes', cursive;
+  --radius: 4px;
+  --radius-sm: 2px;
+  --cover-bg: linear-gradient(180deg, #0a0a0a 0%, #14100a 50%, #0a0a0a 100%);
+  --cover-pattern: repeating-linear-gradient(45deg, transparent, transparent 30px, rgba(201,161,74,0.015) 30px, rgba(201,161,74,0.015) 60px);
+  --nav-bg: rgba(10, 10, 10, 0.92);
+  --nav-border: rgba(201, 161, 74, 0.1);
+  --lightbox-bg: rgba(0, 0, 0, 0.97);
+}
+
+body { background: #0a0a0a; }
+
+/* Section headings — uppercase Cinzel */
+.section-heading {
+  font-family: 'Cinzel', serif;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: clamp(1rem, 3vw, 1.4rem);
+}
+
+/* Cover */
+.cover-label { letter-spacing: 6px; }
+.cover-names { text-shadow: 0 0 40px rgba(201,161,74,0.2); }
+.cover-btn {
+  border-width: 1px;
+  letter-spacing: 3px;
+  border-radius: 0;
+}
+.cover-btn::before { background: linear-gradient(135deg, #c9a14a, #e6c77b); }
+
+/* Cards — sharp corners, gold borders */
+.event-card, .story-card, .rsvp-form, .gift-acc, .wish-card {
+  border-radius: 2px;
+  border: 1px solid rgba(201,161,74,0.15);
+  background: rgba(201,161,74,0.03);
+}
+.cd-box {
+  border-radius: 2px;
+  border: 1px solid rgba(201,161,74,0.15);
+  background: rgba(201,161,74,0.04);
+}
+.cd-box span { color: var(--accent2); }
+
+/* Couple */
+.couple-photo {
+  border: 2px solid var(--accent);
+  box-shadow: 0 0 30px rgba(201,161,74,0.15);
+  border-radius: 50%;
+}
+.couple-nick { text-shadow: 0 0 12px rgba(201,161,74,0.3); }
+
+/* Gold gradient buttons */
+.rsvp-btn { background: linear-gradient(135deg, #c9a14a, #e6c77b); color: #0a0a0a; border-radius: 2px; }
+.gift-toggle-btn { border-radius: 2px; }
+.gift-toggle-btn:hover { background: linear-gradient(135deg, #c9a14a, #e6c77b); color: #0a0a0a; }
+.event-map-btn { border-radius: 2px; }
+.event-map-btn:hover { background: var(--accent); color: #0a0a0a; }
+
+/* Music */
+.music-btn { background: var(--accent); color: #0a0a0a; border-radius: 4px; }
+
+/* Verse */
+.verse-arabic { text-shadow: 0 0 15px rgba(201,161,74,0.2); }
+
+/* Gallery */
+.gallery-item { border-radius: 2px; }
+
+/* Divider */
+.section-divider { background: linear-gradient(90deg, transparent, var(--accent), transparent); }
+.couple-divider-sm { background: var(--accent); }
+
+/* Timeline */
+.story-dot { box-shadow: 0 0 0 3px rgba(201,161,74,0.15); }
+.tl-dot { border-color: var(--bg2); }
+
+/* Footer */
+.ws-footer { border-top-color: rgba(201,161,74,0.1); }
+.footer-couple { text-shadow: 0 0 15px rgba(201,161,74,0.3); }
+
+/* == BG PHOTO: Single couple, dark gold dramatic == */
+.cover-bg-img { opacity: 0.35; filter: grayscale(0.4) contrast(1.15) brightness(0.7); }
+.cover-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(10,10,10,0.35) 0%, rgba(26,21,8,0.5) 50%, rgba(10,10,10,0.65) 100%);
+}
+.hero-bg-img { opacity: 0.3; filter: grayscale(0.35) contrast(1.1) brightness(0.65); }
+.hero-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at center, rgba(10,10,10,0.3) 0%, rgba(10,10,10,0.7) 70%);
+}

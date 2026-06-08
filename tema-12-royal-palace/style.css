@@ -1,0 +1,96 @@
+﻿/* ================================================================
+   TEMA 12: ROYAL PALACE
+   Royal purple + gold, dark mode, majestic & opulent
+   ================================================================ */
+
+:root {
+  --bg: #0e0818;
+  --bg2: #150e22;
+  --surface: rgba(155, 111, 208, 0.05);
+  --border: rgba(155, 111, 208, 0.12);
+  --text: #e8e0f0;
+  --text2: #8a7aa0;
+  --text3: #5a4e6a;
+  --accent: #9b6fd0;
+  --accent2: #c9a14a;
+  --accent-rgb: 155, 111, 208;
+  --font: 'Poppins', sans-serif;
+  --font-display: 'Cinzel', 'Playfair Display', serif;
+  --font-script: 'Great Vibes', cursive;
+  --radius: 10px;
+  --radius-sm: 6px;
+  --cover-bg: linear-gradient(180deg, #0e0818 0%, #1a1030 50%, #0e0818 100%);
+  --cover-pattern: radial-gradient(circle at 50% 50%, rgba(155,111,208,0.04) 0%, transparent 60%);
+  --nav-bg: rgba(14, 8, 24, 0.93);
+  --nav-border: rgba(155, 111, 208, 0.1);
+  --lightbox-bg: rgba(8, 4, 14, 0.97);
+}
+
+body { background: var(--bg); }
+
+/* Headings — Cinzel royal */
+.section-heading {
+  font-family: 'Cinzel', serif;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 0 0 20px rgba(155,111,208,0.2);
+}
+
+/* Cover */
+.cover-names { text-shadow: 0 0 40px rgba(155,111,208,0.3); }
+.cover-ornament { color: var(--accent2); }
+.cover-divider { background: linear-gradient(90deg, transparent, var(--accent2), transparent); }
+
+/* Cards */
+.event-card, .story-card, .rsvp-form, .wish-card, .gift-acc {
+  background: rgba(155,111,208,0.04);
+  border: 1px solid rgba(155,111,208,0.1);
+}
+.cd-box {
+  background: rgba(155,111,208,0.05);
+  border: 1px solid rgba(155,111,208,0.15);
+}
+.cd-box span { color: var(--accent2); text-shadow: 0 0 8px rgba(201,161,74,0.3); }
+
+/* Couple */
+.couple-photo {
+  border: 2px solid var(--accent);
+  box-shadow: 0 0 30px rgba(155,111,208,0.15);
+}
+.couple-nick { text-shadow: 0 0 10px rgba(155,111,208,0.3); }
+
+/* Buttons */
+.rsvp-btn {
+  background: linear-gradient(135deg, var(--accent), #7b4fb0);
+  color: #fff;
+}
+.gift-toggle-btn:hover { background: var(--accent); color: #fff; }
+.event-map-btn:hover { background: var(--accent); color: #fff; }
+.cover-btn:hover { color: var(--bg); }
+
+/* Music */
+.music-btn { background: var(--accent); color: #fff; }
+
+/* Verse */
+.verse-arabic { color: var(--accent2); text-shadow: 0 0 10px rgba(201,161,74,0.15); }
+
+/* Story & Timeline */
+.story-dot { box-shadow: 0 0 8px rgba(155,111,208,0.2); border-color: var(--bg); }
+.story-timeline::before { background: linear-gradient(180deg, var(--accent), rgba(155,111,208,0.1)); }
+.tl-dot { border-color: var(--bg2); }
+
+/* Footer */
+.ws-footer { border-top-color: rgba(155,111,208,0.08); }
+.footer-couple { text-shadow: 0 0 15px rgba(155,111,208,0.3); }
+
+/* == BG PHOTO: Single couple, purple majestic == */
+.cover-bg-img { opacity: 0.35; filter: grayscale(0.3) brightness(0.55); }
+.cover-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(14,8,24,0.3) 0%, rgba(21,14,34,0.5) 50%, rgba(14,8,24,0.65) 100%);
+}
+.hero-bg-img { opacity: 0.3; filter: grayscale(0.25) brightness(0.5); }
+.hero-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at center, rgba(14,8,24,0.25) 0%, rgba(14,8,24,0.72) 70%);
+}

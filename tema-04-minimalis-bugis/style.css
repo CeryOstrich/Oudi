@@ -1,0 +1,83 @@
+﻿/* ================================================================
+   TEMA 04: MINIMALIS BUGIS
+   Earthy brown, tenun motifs, warm traditional Indonesian vibes
+   ================================================================ */
+
+:root {
+  --bg: #f5ebe0;
+  --bg2: #ede0d0;
+  --surface: rgba(139, 69, 19, 0.04);
+  --border: rgba(139, 69, 19, 0.1);
+  --text: #3d2b1f;
+  --text2: #6b5648;
+  --text3: #a08878;
+  --accent: #8b4513;
+  --accent2: #a0522d;
+  --accent-rgb: 139, 69, 19;
+  --font: 'Poppins', sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-script: 'Great Vibes', cursive;
+  --radius: 10px;
+  --radius-sm: 6px;
+  --cover-bg: linear-gradient(180deg, #f0e4d4 0%, #e0d0b8 50%, #d4c4a8 100%);
+  --cover-pattern: repeating-linear-gradient(
+    0deg, transparent, transparent 18px, rgba(139,69,19,0.03) 18px, rgba(139,69,19,0.03) 20px
+  ), repeating-linear-gradient(
+    90deg, transparent, transparent 18px, rgba(139,69,19,0.03) 18px, rgba(139,69,19,0.03) 20px
+  );
+  --nav-bg: rgba(245, 235, 224, 0.93);
+  --nav-border: rgba(139, 69, 19, 0.08);
+  --lightbox-bg: rgba(61, 43, 31, 0.95);
+}
+
+body { background: var(--bg); }
+
+/* Sections */
+.ws-hero { background: linear-gradient(180deg, var(--bg2), var(--bg)); }
+.ws-couple { background: var(--bg2); }
+.ws-timeline { background: var(--bg2); }
+.ws-footer { background: var(--bg2); border-top-color: rgba(139,69,19,0.08); }
+
+/* Cards */
+.event-card, .story-card, .rsvp-form, .wish-card, .gift-acc {
+  background: rgba(255,255,255,0.7);
+  border-color: rgba(139,69,19,0.08);
+  box-shadow: 0 1px 8px rgba(139,69,19,0.04);
+}
+.cd-box {
+  background: rgba(255,255,255,0.6);
+  border-color: rgba(139,69,19,0.1);
+}
+
+/* Couple */
+.couple-photo { border-color: rgba(139,69,19,0.3); box-shadow: 0 4px 20px rgba(139,69,19,0.08); }
+
+/* Buttons */
+.rsvp-btn { background: var(--accent); color: #f5ebe0; }
+.cover-btn:hover, .gift-toggle-btn:hover, .event-map-btn:hover { color: #f5ebe0; }
+.music-btn { background: var(--accent); color: #f5ebe0; }
+
+/* Forms */
+.f-group input, .f-group select, .f-group textarea {
+  background: rgba(255,255,255,0.5);
+  border-color: rgba(139,69,19,0.1);
+}
+
+/* Ornamental pattern hint on cover */
+.cover-ornament { letter-spacing: 14px; opacity: 0.4; }
+
+/* Story & Timeline */
+.story-dot { box-shadow: 0 0 0 3px rgba(139,69,19,0.1); border-color: var(--bg); }
+.tl-dot { border-color: var(--bg2); }
+
+/* == BG PHOTO: Single couple, earth warm == */
+.cover-bg-img { opacity: 0.22; filter: sepia(0.15); }
+.cover-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(245,235,224,0.5) 0%, rgba(232,213,192,0.65) 100%);
+}
+.hero-bg-img { opacity: 0.18; filter: sepia(0.1); }
+.hero-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at center, rgba(245,235,224,0.4) 0%, rgba(245,235,224,0.75) 70%);
+}

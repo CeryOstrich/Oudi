@@ -1,0 +1,98 @@
+﻿/* ================================================================
+   TEMA 07: ISLAMIC GEOMETRIC
+   Emerald green, geometric patterns, elegant Islamic aesthetics
+   ================================================================ */
+
+:root {
+  --bg: #f0f5f0;
+  --bg2: #e5ede5;
+  --surface: rgba(46, 125, 111, 0.04);
+  --border: rgba(46, 125, 111, 0.1);
+  --text: #1a2e1a;
+  --text2: #4a6a4a;
+  --text3: #7a9a7a;
+  --accent: #2e7d6f;
+  --accent2: #1a5a4e;
+  --accent-rgb: 46, 125, 111;
+  --font: 'Poppins', sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-script: 'Great Vibes', cursive;
+  --radius: 12px;
+  --radius-sm: 6px;
+  --cover-bg: linear-gradient(180deg, #e8f0e8 0%, #d5e5d5 50%, #c8dcc8 100%);
+  --cover-pattern: repeating-conic-gradient(
+    rgba(46,125,111,0.02) 0% 25%, transparent 0% 50%
+  ) 0 0 / 40px 40px;
+  --nav-bg: rgba(240, 245, 240, 0.93);
+  --nav-border: rgba(46, 125, 111, 0.08);
+  --lightbox-bg: rgba(26, 46, 26, 0.95);
+}
+
+body { background: var(--bg); }
+
+/* Verse styling — enhanced for Islamic theme */
+.verse-arabic {
+  font-family: 'Amiri', 'Traditional Arabic', serif;
+  font-size: clamp(1.1rem, 3.5vw, 1.4rem);
+  line-height: 2.6;
+  color: var(--accent);
+}
+.verse-ref { letter-spacing: 3px; }
+
+/* Sections */
+.ws-hero { background: linear-gradient(180deg, var(--bg2), var(--bg)); }
+.ws-couple { background: var(--bg2); }
+.ws-timeline { background: var(--bg2); }
+.ws-footer { background: var(--bg2); border-top-color: rgba(46,125,111,0.08); }
+
+/* Cards */
+.event-card, .story-card, .rsvp-form, .wish-card, .gift-acc {
+  background: rgba(255,255,255,0.8);
+  border-color: rgba(46,125,111,0.08);
+  box-shadow: 0 1px 10px rgba(46,125,111,0.04);
+}
+.cd-box {
+  background: rgba(255,255,255,0.7);
+  border-color: rgba(46,125,111,0.1);
+}
+
+/* Couple */
+.couple-photo { border-color: rgba(46,125,111,0.3); box-shadow: 0 4px 24px rgba(46,125,111,0.08); }
+
+/* Buttons */
+.rsvp-btn { background: var(--accent); color: #fff; }
+.cover-btn:hover, .gift-toggle-btn:hover, .event-map-btn:hover { color: #fff; }
+.music-btn { background: var(--accent); color: #fff; }
+
+/* Forms */
+.f-group input, .f-group select, .f-group textarea {
+  background: rgba(240,245,240,0.8);
+  border-color: rgba(46,125,111,0.1);
+}
+
+/* Ornamental — geometric feel */
+.cover-ornament {
+  letter-spacing: 10px;
+  font-size: 1rem;
+}
+.section-divider {
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  height: 2px;
+  opacity: 0.15;
+}
+
+/* Story & Timeline */
+.story-dot { box-shadow: 0 0 0 3px rgba(46,125,111,0.1); border-color: var(--bg); }
+.tl-dot { border-color: var(--bg2); }
+
+/* == BG PHOTO: Single couple, emerald tint == */
+.cover-bg-img { opacity: 0.22; filter: brightness(0.95); }
+.cover-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(232,240,232,0.5) 0%, rgba(200,220,200,0.65) 100%);
+}
+.hero-bg-img { opacity: 0.18; }
+.hero-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at center, rgba(224,237,224,0.35) 0%, rgba(240,245,240,0.72) 70%);
+}

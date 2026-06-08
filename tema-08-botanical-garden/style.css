@@ -1,0 +1,80 @@
+﻿/* ================================================================
+   TEMA 08: BOTANICAL GARDEN
+   Leaf green, natural fresh, garden party vibes
+   ================================================================ */
+
+:root {
+  --bg: #f2f7f2;
+  --bg2: #e8f0e8;
+  --surface: rgba(74, 124, 89, 0.04);
+  --border: rgba(74, 124, 89, 0.08);
+  --text: #1e2e1e;
+  --text2: #4a6a4a;
+  --text3: #8aaa8a;
+  --accent: #4a7c59;
+  --accent2: #3a6048;
+  --accent-rgb: 74, 124, 89;
+  --font: 'Poppins', sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-script: 'Great Vibes', cursive;
+  --radius: 16px;
+  --radius-sm: 8px;
+  --cover-bg: linear-gradient(180deg, #edf5ed 0%, #dde8dd 50%, #d0e0d0 100%);
+  --cover-pattern: radial-gradient(circle at 15% 85%, rgba(74,124,89,0.04) 0%, transparent 40%),
+                   radial-gradient(circle at 85% 15%, rgba(58,96,72,0.03) 0%, transparent 40%);
+  --nav-bg: rgba(242, 247, 242, 0.92);
+  --nav-border: rgba(74, 124, 89, 0.06);
+  --lightbox-bg: rgba(30, 46, 30, 0.95);
+}
+
+body { background: var(--bg); }
+
+/* Sections */
+.ws-hero { background: linear-gradient(180deg, var(--bg2), var(--bg)); }
+.ws-couple { background: var(--bg2); }
+.ws-timeline { background: var(--bg2); }
+.ws-footer { background: var(--bg2); border-top-color: rgba(74,124,89,0.06); }
+
+/* Cards */
+.event-card, .story-card, .rsvp-form, .wish-card, .gift-acc {
+  background: rgba(255,255,255,0.75);
+  border-color: rgba(74,124,89,0.06);
+  box-shadow: 0 2px 12px rgba(74,124,89,0.04);
+}
+.cd-box {
+  background: rgba(255,255,255,0.65);
+  border-color: rgba(74,124,89,0.08);
+}
+
+/* Couple */
+.couple-photo { border-color: rgba(74,124,89,0.25); box-shadow: 0 4px 24px rgba(74,124,89,0.08); }
+
+/* Buttons */
+.rsvp-btn { background: var(--accent); color: #fff; }
+.cover-btn:hover, .gift-toggle-btn:hover, .event-map-btn:hover { color: #fff; }
+.music-btn { background: var(--accent); color: #fff; }
+
+/* Forms */
+.f-group input, .f-group select, .f-group textarea {
+  background: rgba(242,247,242,0.8);
+  border-color: rgba(74,124,89,0.08);
+}
+
+/* Story */
+.story-dot { box-shadow: 0 0 0 3px rgba(74,124,89,0.1); border-color: var(--bg); }
+.tl-dot { border-color: var(--bg2); }
+
+/* Gallery */
+.gallery-item { border-radius: 12px; }
+
+/* == BG PHOTO: Single couple, natural green == */
+.cover-bg-img { opacity: 0.22; filter: saturate(0.9); }
+.cover-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(237,245,237,0.45) 0%, rgba(208,224,208,0.62) 100%);
+}
+.hero-bg-img { opacity: 0.18; filter: saturate(0.9); }
+.hero-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at center, rgba(232,240,232,0.35) 0%, rgba(242,247,242,0.72) 70%);
+}

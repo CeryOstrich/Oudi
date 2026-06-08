@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Oudi — Undangan Digital Premium</title>
+  <meta name="description" content="Koleksi tema undangan digital pernikahan premium. 20 konsep desain unik untuk hari spesial Anda.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { font-size:16px; scroll-behavior:smooth; }
+    body {
+      font-family: 'Outfit', system-ui, sans-serif;
+      background: #08080f;
+      color: #e8e4de;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    a { text-decoration:none; color:inherit; }
+
+    /* ── Hero ── */
+    header {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 24px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-glow {
+      position: absolute;
+      width: 500px; height: 500px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(201,169,110,0.08) 0%, transparent 70%);
+      top: 20%; left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      animation: floatGlow 8s ease-in-out infinite;
+    }
+    @keyframes floatGlow {
+      0%,100% { transform: translate(-50%,-50%) scale(1); }
+      50% { transform: translate(-50%,-50%) scale(1.15); }
+    }
+    .hero-tag {
+      font-size: 0.72rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #c9a96e;
+      margin-bottom: 16px;
+      opacity: 0;
+      animation: fadeUp 0.6s ease 0.3s forwards;
+    }
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 16px;
+      opacity: 0;
+      animation: fadeUp 0.6s ease 0.5s forwards;
+    }
+    .accent { color: #c9a96e; }
+    .hero-desc {
+      max-width: 520px;
+      font-size: 0.9rem;
+      color: #8a8a9e;
+      line-height: 1.7;
+      margin: 0 auto 28px;
+      opacity: 0;
+      animation: fadeUp 0.6s ease 0.7s forwards;
+    }
+    .hero-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 32px;
+      background: linear-gradient(135deg, #c9a96e, #a8864e);
+      color: #0a0a14;
+      font-weight: 600;
+      font-size: 0.85rem;
+      border-radius: 50px;
+      letter-spacing: 1px;
+      transition: all 0.3s;
+      opacity: 0;
+      animation: fadeUp 0.6s ease 0.9s forwards;
+    }
+    .hero-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201,169,110,0.3); }
+
+    @keyframes fadeUp {
+      to { opacity:1; transform:translateY(0); }
+    }
+    .hero-tag, h1, .hero-desc, .hero-btn {
+      transform: translateY(16px);
+    }
+
+    /* ── Katalog ── */
+    #katalog {
+      padding: 80px 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .section-header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    .section-tag {
+      font-size: 0.65rem;
+      letter-spacing: 4px;
+      color: #c9a96e;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.4rem, 3.5vw, 2rem);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .section-desc {
+      font-size: 0.85rem;
+      color: #8a8a9e;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    /* ── Cards ── */
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: all 0.4s ease;
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    .card.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(201,169,110,0.2);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+    }
+    .card-preview {
+      height: 140px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .card-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      font-size: 0.6rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      background: rgba(0,0,0,0.4);
+      backdrop-filter: blur(8px);
+      border-radius: 6px;
+      color: rgba(255,255,255,0.6);
+      letter-spacing: 1px;
+    }
+    .card-icon { font-size: 2.5rem; }
+    .card-body { padding: 20px; }
+    .card-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .card-desc {
+      font-size: 0.78rem;
+      color: #8a8a9e;
+      line-height: 1.6;
+      margin-bottom: 12px;
+    }
+    .card-link {
+      font-size: 0.75rem;
+      color: var(--card-accent, #c9a96e);
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    .card-status {
+      font-size: 0.65rem;
+      color: #55556a;
+      padding: 3px 8px;
+      background: rgba(255,255,255,0.04);
+      border-radius: 4px;
+      display: inline-block;
+      margin-top: 6px;
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 48px 24px;
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+    .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .logo-icon { color: #c9a96e; margin-right: 4px; }
+    .footer-text { font-size: 0.78rem; color: #55556a; }
+    .footer-copy { font-size: 0.65rem; color: #333; margin-top: 8px; }
+
+    @media (max-width: 480px) {
+      .catalog-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HERO ===== -->
+  <header>
+    <div class="hero-glow"></div>
+    <p class="hero-tag">✦ Undangan Digital Premium</p>
+    <h1>Koleksi Tema <span class="accent">Undangan</span></h1>
+    <p class="hero-desc">20 konsep desain undangan pernikahan digital. Setiap tema dirancang dengan perhatian terhadap detail untuk memberikan kesan mendalam bagi tamu Anda.</p>
+    <a href="#katalog" class="hero-btn">Lihat Koleksi ↓</a>
+  </header>
+
+  <!-- ===== KATALOG ===== -->
+  <section id="katalog">
+    <div class="section-header">
+      <p class="section-tag">THEME COLLECTION</p>
+      <h2 class="section-title">20 Konsep Desain</h2>
+      <p class="section-desc">Pilih tema yang sesuai dengan kepribadian dan visi pernikahan Anda.</p>
+    </div>
+
+    <div class="catalog-grid">
+
+      <!-- Tema 01 -->
+      <a href="tema-01-minimalis-modern/index.html" class="card" style="--card-accent:#c9a96e">
+        <div class="card-preview" style="background:linear-gradient(135deg,#faf8f5 0%,#f0ece6 50%,#e8dfd3 100%)">
+          <div class="card-badge">01</div>
+          <div class="card-icon">✨</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Minimalis Modern</h3>
+          <p class="card-desc">Clean, warm cream tones dengan aksen emas lembut. Tipografi elegan dan tata letak minimalis yang premium.</p>
+          <span class="card-link">Preview →</span>
+        </div>
+      </a>
+
+      <!-- Tema 02 -->
+      <a href="tema-02-floral-elegance/index.html" class="card" style="--card-accent:#d4869c">
+        <div class="card-preview" style="background:linear-gradient(135deg,#fdf2f8 0%,#fce7f3 50%,#f5d0e0 100%)">
+          <div class="card-badge">02</div>
+          <div class="card-icon">🌸</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Floral Elegance</h3>
+          <p class="card-desc">Dekorasi bunga-bunga, dusty pink, dan tipografi serif yang anggun.</p>
+          <span class="card-link">Preview →</span>
+        </div>
+      </a>
+
+      <!-- Tema 03 -->
+      <a href="tema-03-luxury-gold/index.html" class="card" style="--card-accent:#c9a14a">
+        <div class="card-preview" style="background:linear-gradient(135deg,#0a0a0a 0%,#1a1508 50%,#2a2010 100%)">
+          <div class="card-badge">03</div>
+          <div class="card-icon">👑</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Luxury Gold</h3>
+          <p class="card-desc">Emas mewah di atas hitam pekat. Serif bold dan kesan royal premium.</p>
+          <span class="card-link">Preview →</span>
+        </div>
+      </a>
+
+      <!-- Tema 04 -->
+      <a href="tema-04-minimalis-bugis/index.html" class="card" style="--card-accent:#8b4513">
+        <div class="card-preview" style="background:linear-gradient(135deg,#f5ebe0 0%,#e8d5c0 50%,#d4b896 100%)">
+          <div class="card-badge">04</div>
+          <div class="card-icon">🏛️</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Minimalis Bugis</h3>
+          <p class="card-desc">Cokelat tua, motif tenun Bugis, dan nuansa earthy yang hangat.</p>
+          <span class="card-link">Preview →</span>
+        </div>
+      </a>
+
+      <!-- Tema 05 -->
+      <a href="tema-05-rustic-vintage/index.html" class="card" style="--card-accent:#a0826d">
+        <div class="card-preview" style="background:linear-gradient(135deg,#f5efe6 0%,#e8ddd0 50%,#d4c4b0 100%)">
+          <div class="card-badge">05</div>
+          <div class="card-icon">🕰️</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Rustic Vintage</h3>
+          <p class="card-desc">Nuansa kayu, tekstur kertas tua, dan sentuhan vintage yang nostalgia.</p>
+          <span class="card-link">Preview →</span>
+        </div>
+      </a>
+
+      <!-- Tema 06 -->
+      <a href="tema-06-watercolor-art/index.html" class="card" style="--card-accent:#7ca5c4">
+        <div class="card-preview" style="background:linear-gradient(135deg,#f0f4f8 0%,#d4e4f0 50%,#bdd4e8 100%)">
+          <div class="card-badge">06</div>
+          <div class="card-icon">🎨</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Watercolor Art</h3>
+          <p class="card-desc">Biru pastel dengan efek cat air yang artistik dan menenangkan.</p>
+          <span class="card-link">Preview →</span>
+        </div>
+      </a>
+
+      <!-- Tema 07 -->
+      <a href="tema-07-islamic-geometric/index.html" class="card" style="--card-accent:#2e7d6f">
+        <div class="card-preview" style="background:linear-gradient(135deg,#e8f0e8 0%,#d0e0d0 50%,#b8d0b8 100%)">
+          <div class="card-badge">07</div>
+          <div class="card-icon">🕌</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Islamic Geometric</h3>
+          <p class="card-desc">Hijau zamrud dengan pola geometris islami yang indah dan bermakna.</p>
+          <span class="card-link">Preview →</span>
+        </div>
+      </a>
+
+      <!-- Tema 08 -->
+      <a href="tema-08-botanical-garden/index.html" class="card" style="--card-accent:#4a7c59">
+        <div class="card-preview" style="background:linear-gradient(135deg,#f0f5f0 0%,#d5e8d8 50%,#b8d4be 100%)">
+          <div class="card-badge">08</div>
+          <div class="card-icon">🌿</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Botanical Garden</h3>
+          <p class="card-desc">Hijau daun segar, nuansa natural, dan keindahan taman botanis.</p>
+          <span class="card-link">Preview →</span>
+        </div>
+      </a>
+
+      <!-- Tema 09 -->
+      <a href="tema-09-javanese-heritage/index.html" class="card" style="--card-accent:#8b6914">
+        <div class="card-preview" style="background:linear-gradient(135deg,#1a1508 0%,#2e2410 50%,#3d3018 100%)">
+          <div class="card-badge">09</div>
+          <div class="card-icon">🏵️</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Javanese Heritage</h3>
+          <p class="card-desc">Emas tua, motif batik, dan nuansa tradisional Jawa yang agung.</p>
+          <span class="card-link">Preview →</span>
+        </div>
+      </a>
+
+      <!-- Tema 10 -->
+      <a href="tema-10-boho-chic/index.html" class="card" style="--card-accent:#c4956a">
+        <div class="card-preview" style="background:linear-gradient(135deg,#f5ebe0 0%,#edd8c4 50%,#e0c8a8 100%)">
+          <div class="card-badge">10</div>
+          <div class="card-icon">🪶</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Boho Chic</h3>
+          <p class="card-desc">Terracotta, bohemian vibes, dan kebebasan gaya yang artistic.</p>
+          <span class="card-link">Preview →</span>
+        </div>
+      </a>
+
+      <!-- Tema 11 -->
+      <a href="tema-11-monochrome-classic/index.html" class="card" style="--card-accent:#555555">
+        <div class="card-preview" style="background:linear-gradient(135deg,#ffffff 0%,#e0e0e0 50%,#c0c0c0 100%)">
+          <div class="card-badge">11</div>
+          <div class="card-icon">⬛</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Monochrome Classic</h3>
+          <p class="card-desc">Hitam-putih klasik dengan kontras tinggi dan kesan timeless.</p>
+          <span class="card-link">Preview →</span>
+        </div>
+      </a>
+
+      <!-- Tema 12 -->
+      <a href="tema-12-royal-palace/index.html" class="card" style="--card-accent:#7b3f9e">
+        <div class="card-preview" style="background:linear-gradient(135deg,#1a0a2e 0%,#2d1052 50%,#3a1568 100%)">
+          <div class="card-badge">12</div>
+          <div class="card-icon">🏰</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Royal Palace</h3>
+          <p class="card-desc">Ungu royal dengan emas, kesan istana mewah dan megah.</p>
+          <span class="card-link">Preview →</span>
+        </div>
+      </a>
+
+      <!-- Tema 13 -->
+      <a href="tema-13-retro-90s/index.html" class="card" style="--card-accent:#ff6b9d">
+        <div class="card-preview" style="background:linear-gradient(135deg,#ffe4ec 0%,#ffb8d0 50%,#ff8cb8 100%)">
+          <div class="card-badge">13</div>
+          <div class="card-icon">📼</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Retro 90s</h3>
+          <p class="card-desc">Pink neon, font playful, dan nostalgia era 90-an yang seru.</p>
+          <span class="card-link">Preview →</span>
+        </div>
+      </a>
+
+      <!-- Tema 14 -->
+      <a href="tema-14-tropical-beach/index.html" class="card" style="--card-accent:#00a8cc">
+        <div class="card-preview" style="background:linear-gradient(135deg,#e0f7ff 0%,#87ceeb 50%,#5bb8d4 100%)">
+          <div class="card-badge">14</div>
+          <div class="card-icon">🏖️</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Tropical Beach</h3>
+          <p class="card-desc">Biru laut, pantai tropis, dan suasana liburan yang cerah.</p>
+          <span class="card-link">Preview →</span>
+        </div>
+      </a>
+
+      <!-- Tema 15 -->
+      <a href="tema-15-autumn-leaves/index.html" class="card" style="--card-accent:#c75b39">
+        <div class="card-preview" style="background:linear-gradient(135deg,#f5e6d0 0%,#e8c4a0 50%,#d4a070 100%)">
+          <div class="card-badge">15</div>
+          <div class="card-icon">🍂</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Autumn Leaves</h3>
+          <p class="card-desc">Orange dan merah kecokelatan, nuansa daun gugur yang hangat.</p>
+          <span class="card-link">Preview →</span>
+        </div>
+      </a>
+
+      <!-- Tema 16 -->
+      <a href="tema-16-fairy-tale/index.html" class="card" style="--card-accent:#9b8ec4">
+        <div class="card-preview" style="background:linear-gradient(135deg,#f0e8ff 0%,#ddd0f5 50%,#c8b8e8 100%)">
+          <div class="card-badge">16</div>
+          <div class="card-icon">🧚</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Fairy Tale</h3>
+          <p class="card-desc">Lavender, fantasy sparkle, dan keajaiban dunia dongeng.</p>
+          <span class="card-link">Preview →</span>
+        </div>
+      </a>
+
+
+      <!-- Tema 20 -->
+      <a href="tema-20-pastel-cloud/index.html" class="card" style="--card-accent:#a8d5e2">
+        <div class="card-preview" style="background:linear-gradient(135deg,#f0f8ff 0%,#e0f0ff 50%,#d0e8f8 100%)">
+          <div class="card-badge">20</div>
+          <div class="card-icon">☁️</div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Pastel Cloud</h3>
+          <p class="card-desc">Biru-pink pastel, dreamy clouds, dan kesan yang lembut dan manis.</p>
+          <span class="card-link">Preview →</span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p class="footer-logo"><span class="logo-icon">◆</span> Oudi <span class="accent">Invitation</span></p>
+    <p class="footer-text">Undangan digital premium untuk hari spesial Anda.</p>
+    <p class="footer-copy">© 2026 Oudi. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Scroll reveal for cards
+    const observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry, i) {
+        if (entry.isIntersecting) {
+          entry.target.style.transitionDelay = (i * 0.06) + 's';
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.card').forEach(function(el) { observer.observe(el); });
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+      a.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(a.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+﻿/* ================================================================
+   TEMA 02: FLORAL ELEGANCE
+   Dusty pink, rose, soft serif — romantic garden wedding vibes
+   ================================================================ */
+
+:root {
+  --bg: #fdf6f8;
+  --bg2: #f8eff2;
+  --surface: rgba(180, 100, 130, 0.04);
+  --border: rgba(180, 100, 130, 0.1);
+  --text: #3d2a33;
+  --text2: #7d5f6b;
+  --text3: #b8a0a8;
+  --accent: #d4869c;
+  --accent2: #b06080;
+  --accent-rgb: 212, 134, 156;
+  --font: 'Cormorant Garamond', Georgia, serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-script: 'Great Vibes', cursive;
+  --radius: 20px;
+  --radius-sm: 10px;
+  --cover-bg: linear-gradient(180deg, #fdf2f5 0%, #f5e0e8 50%, #eedae2 100%);
+  --cover-pattern: radial-gradient(circle at 20% 80%, rgba(212,134,156,0.04) 0%, transparent 50%),
+                   radial-gradient(circle at 80% 20%, rgba(176,96,128,0.04) 0%, transparent 50%);
+  --nav-bg: rgba(253, 246, 248, 0.92);
+  --nav-border: rgba(212, 134, 156, 0.08);
+  --lightbox-bg: rgba(61, 42, 51, 0.95);
+}
+
+body { background: var(--bg); font-size: 15px; }
+
+/* Cover */
+.cover-ornament { font-size: 1.6rem; letter-spacing: 16px; }
+
+/* Sections */
+.ws-hero { background: linear-gradient(180deg, var(--bg2), var(--bg)); }
+.ws-couple { background: var(--bg2); }
+.ws-timeline { background: var(--bg2); }
+.ws-footer { background: var(--bg2); border-top-color: rgba(212,134,156,0.1); }
+
+/* Cards */
+.event-card, .story-card, .rsvp-form, .wish-card, .gift-acc {
+  background: #ffffff;
+  border-color: rgba(212,134,156,0.08);
+  box-shadow: 0 2px 12px rgba(212,134,156,0.05);
+}
+.cd-box {
+  background: #ffffff;
+  border-color: rgba(212,134,156,0.1);
+  box-shadow: 0 2px 10px rgba(212,134,156,0.04);
+}
+
+/* Couple */
+.couple-photo { border-color: rgba(212,134,156,0.3); box-shadow: 0 4px 24px rgba(212,134,156,0.1); }
+
+/* Forms */
+.f-group input, .f-group select, .f-group textarea {
+  background: rgba(253,246,248,0.8); border-color: rgba(212,134,156,0.12);
+}
+.rsvp-btn { background: var(--accent); color: #fff; }
+.cover-btn:hover, .gift-toggle-btn:hover, .event-map-btn:hover { color: #fff; }
+
+/* Music */
+.music-btn { background: var(--accent); color: #fff; }
+
+/* Ornamental separator */
+.section-divider { background: linear-gradient(90deg, transparent, var(--accent), transparent); opacity: 0.2; }
+
+/* Story dot enhanced */
+.story-dot { box-shadow: 0 0 0 4px rgba(212,134,156,0.12); }
+.tl-dot { border-color: var(--bg2); }
+
+/* == BG PHOTO: Single couple, romantic pink overlay == */
+.cover-bg-img { opacity: 0.28; filter: saturate(0.9); object-position: center 20%; }
+.cover-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 50% 40%, rgba(253,242,248,0.35) 0%, rgba(245,208,224,0.65) 70%);
+}
+.hero-bg-img { opacity: 0.22; filter: saturate(0.9); }
+.hero-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at center, rgba(253,242,248,0.35) 0%, rgba(250,235,242,0.72) 70%);
+}

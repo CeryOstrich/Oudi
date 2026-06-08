@@ -1,0 +1,93 @@
+﻿/* ================================================================
+   TEMA 13: RETRO 90s
+   Hot pink, playful, nostalgic 90s vibes with bold colors
+   ================================================================ */
+
+:root {
+  --bg: #fff0f5;
+  --bg2: #ffe4ef;
+  --surface: rgba(255, 107, 157, 0.05);
+  --border: rgba(255, 107, 157, 0.12);
+  --text: #3a1828;
+  --text2: #8a5068;
+  --text3: #bb8898;
+  --accent: #ff6b9d;
+  --accent2: #ff3d7f;
+  --accent-rgb: 255, 107, 157;
+  --font: 'Poppins', sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-script: 'Satisfy', cursive;
+  --radius: 16px;
+  --radius-sm: 10px;
+  --cover-bg: linear-gradient(135deg, #ffe4ec 0%, #ffb8d0 50%, #ffa0c0 100%);
+  --cover-pattern: repeating-linear-gradient(
+    -45deg, transparent, transparent 10px, rgba(255,107,157,0.03) 10px, rgba(255,107,157,0.03) 20px
+  );
+  --nav-bg: rgba(255, 240, 245, 0.93);
+  --nav-border: rgba(255, 107, 157, 0.1);
+  --lightbox-bg: rgba(58, 24, 40, 0.95);
+}
+
+body { background: var(--bg); }
+
+/* Script font — Satisfy for 90s playfulness */
+.cover-names, .couple-nick, .hero-names, .footer-couple {
+  font-family: 'Satisfy', cursive;
+}
+.cover-names { font-size: clamp(2.4rem, 9vw, 3.8rem); }
+.hero-names { font-size: clamp(2.2rem, 8vw, 3.5rem); }
+
+/* Sections */
+.ws-hero { background: linear-gradient(135deg, var(--bg2), var(--bg)); }
+.ws-couple { background: var(--bg2); }
+.ws-timeline { background: var(--bg2); }
+.ws-footer { background: var(--bg2); border-top-color: rgba(255,107,157,0.1); }
+
+/* Cards — playful rounded */
+.event-card, .story-card, .rsvp-form, .wish-card, .gift-acc {
+  background: rgba(255,255,255,0.8);
+  border-color: rgba(255,107,157,0.1);
+  box-shadow: 0 3px 16px rgba(255,107,157,0.06);
+}
+.cd-box {
+  background: rgba(255,255,255,0.7);
+  border: 2px solid rgba(255,107,157,0.15);
+}
+.cd-box span { color: var(--accent2); }
+
+/* Couple */
+.couple-photo { border-color: rgba(255,107,157,0.3); box-shadow: 0 4px 20px rgba(255,107,157,0.1); }
+
+/* Buttons */
+.rsvp-btn { background: linear-gradient(135deg, #ff6b9d, #ff3d7f); color: #fff; }
+.cover-btn:hover { color: #fff; }
+.gift-toggle-btn:hover { background: var(--accent); color: #fff; }
+.event-map-btn:hover { background: var(--accent); color: #fff; }
+
+/* Music */
+.music-btn { background: var(--accent); color: #fff; }
+
+/* Forms */
+.f-group input, .f-group select, .f-group textarea {
+  background: rgba(255,255,255,0.6);
+  border-color: rgba(255,107,157,0.12);
+}
+
+/* Story */
+.story-dot { box-shadow: 0 0 0 4px rgba(255,107,157,0.1); border-color: var(--bg); }
+.tl-dot { border-color: var(--bg2); }
+
+/* Gallery */
+.gallery-item { border-radius: 12px; }
+
+/* == BG PHOTO: Single couple, pink playful == */
+.cover-bg-img { opacity: 0.25; filter: saturate(1.1); }
+.cover-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(135deg, rgba(255,228,236,0.45) 0%, rgba(255,160,192,0.55) 100%);
+}
+.hero-bg-img { opacity: 0.2; filter: saturate(1.05); }
+.hero-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at center, rgba(255,228,239,0.35) 0%, rgba(255,240,245,0.72) 70%);
+}

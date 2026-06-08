@@ -1,0 +1,90 @@
+﻿/* ================================================================
+   TEMA 16: FAIRY TALE
+   Lavender, sparkle, dreamy fantasy, enchanted & magical
+   ================================================================ */
+
+:root {
+  --bg: #f8f0ff;
+  --bg2: #f0e8f8;
+  --surface: rgba(155, 142, 196, 0.05);
+  --border: rgba(155, 142, 196, 0.1);
+  --text: #2a2040;
+  --text2: #6a5a80;
+  --text3: #9a90b0;
+  --accent: #9b8ec4;
+  --accent2: #7a6ca8;
+  --accent-rgb: 155, 142, 196;
+  --font: 'Cormorant Garamond', Georgia, serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-script: 'Great Vibes', cursive;
+  --radius: 24px;
+  --radius-sm: 14px;
+  --cover-bg: linear-gradient(180deg, #f0e8ff 0%, #ddd0f5 50%, #d0c0f0 100%);
+  --cover-pattern: radial-gradient(circle at 25% 75%, rgba(155,142,196,0.06) 0%, transparent 40%),
+                   radial-gradient(circle at 75% 25%, rgba(200,180,230,0.05) 0%, transparent 40%),
+                   radial-gradient(circle at 50% 50%, rgba(220,200,250,0.03) 0%, transparent 50%);
+  --nav-bg: rgba(248, 240, 255, 0.92);
+  --nav-border: rgba(155, 142, 196, 0.08);
+  --lightbox-bg: rgba(42, 32, 64, 0.95);
+}
+
+body { background: var(--bg); font-size: 15px; }
+
+/* Sections */
+.ws-hero { background: linear-gradient(180deg, var(--bg2), var(--bg)); }
+.ws-couple { background: var(--bg2); }
+.ws-timeline { background: var(--bg2); }
+.ws-footer { background: var(--bg2); border-top-color: rgba(155,142,196,0.08); }
+
+/* Cards — very rounded, dreamy */
+.event-card, .story-card, .rsvp-form, .wish-card, .gift-acc {
+  background: rgba(255,255,255,0.7);
+  border-color: rgba(155,142,196,0.08);
+  box-shadow: 0 3px 18px rgba(155,142,196,0.06);
+  border-radius: 24px;
+}
+.cd-box {
+  background: rgba(255,255,255,0.6);
+  border-color: rgba(155,142,196,0.1);
+  border-radius: 20px;
+}
+
+/* Couple */
+.couple-photo {
+  border-color: rgba(155,142,196,0.3);
+  box-shadow: 0 6px 30px rgba(155,142,196,0.1);
+}
+
+/* Buttons */
+.rsvp-btn { background: linear-gradient(135deg, #9b8ec4, #7a6ca8); color: #fff; }
+.cover-btn:hover, .gift-toggle-btn:hover, .event-map-btn:hover { color: #fff; }
+.music-btn { background: var(--accent); color: #fff; }
+
+/* Forms */
+.f-group input, .f-group select, .f-group textarea {
+  background: rgba(248,240,255,0.8);
+  border-color: rgba(155,142,196,0.1);
+  border-radius: 14px;
+}
+
+/* Gallery */
+.gallery-item { border-radius: 18px; }
+
+/* Story */
+.story-dot { box-shadow: 0 0 0 4px rgba(155,142,196,0.1); border-color: var(--bg); }
+.tl-dot { border-color: var(--bg2); }
+
+/* Cover ornament — sparkle */
+.cover-ornament { letter-spacing: 16px; opacity: 0.4; }
+
+/* == BG PHOTO: Single couple, dreamy lavender == */
+.cover-bg-img { opacity: 0.25; filter: saturate(0.9); }
+.cover-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(240,232,255,0.45) 0%, rgba(208,192,240,0.6) 100%);
+}
+.hero-bg-img { opacity: 0.2; filter: saturate(0.9); }
+.hero-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at center, rgba(240,232,255,0.35) 0%, rgba(248,240,255,0.72) 70%);
+}

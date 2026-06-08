@@ -1,0 +1,104 @@
+﻿/* ================================================================
+   TEMA 09: JAVANESE HERITAGE
+   Old gold, dark mode, batik patterns, traditional Javanese elegance
+   ================================================================ */
+
+:root {
+  --bg: #1a1508;
+  --bg2: #221c0d;
+  --surface: rgba(184, 148, 26, 0.05);
+  --border: rgba(184, 148, 26, 0.12);
+  --text: #e8dcc0;
+  --text2: #a0906a;
+  --text3: #6a5e40;
+  --accent: #b8941a;
+  --accent2: #d4aa30;
+  --accent-rgb: 184, 148, 26;
+  --font: 'Poppins', sans-serif;
+  --font-display: 'Cinzel', 'Playfair Display', serif;
+  --font-script: 'Great Vibes', cursive;
+  --radius: 8px;
+  --radius-sm: 4px;
+  --cover-bg: linear-gradient(180deg, #1a1508 0%, #241e10 50%, #1a1508 100%);
+  --cover-pattern: repeating-linear-gradient(
+    60deg, transparent, transparent 14px, rgba(184,148,26,0.02) 14px, rgba(184,148,26,0.02) 16px
+  ), repeating-linear-gradient(
+    -60deg, transparent, transparent 14px, rgba(184,148,26,0.02) 14px, rgba(184,148,26,0.02) 16px
+  );
+  --nav-bg: rgba(26, 21, 8, 0.93);
+  --nav-border: rgba(184, 148, 26, 0.1);
+  --lightbox-bg: rgba(10, 8, 2, 0.96);
+}
+
+body { background: var(--bg); }
+
+/* Headings — Cinzel for Javanese royal feel */
+.section-heading {
+  font-family: 'Cinzel', serif;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-size: clamp(1rem, 3vw, 1.3rem);
+}
+
+/* Cover */
+.cover-names { text-shadow: 0 0 30px rgba(184,148,26,0.2); }
+.cover-ornament { opacity: 0.4; }
+
+/* Cards */
+.event-card, .story-card, .rsvp-form, .wish-card, .gift-acc {
+  background: rgba(184,148,26,0.03);
+  border: 1px solid rgba(184,148,26,0.12);
+}
+.cd-box {
+  background: rgba(184,148,26,0.04);
+  border-color: rgba(184,148,26,0.15);
+}
+.cd-box span { color: var(--accent2); }
+
+/* Couple */
+.couple-photo {
+  border: 2px solid rgba(184,148,26,0.4);
+  box-shadow: 0 0 28px rgba(184,148,26,0.12);
+}
+.couple-nick { text-shadow: 0 0 10px rgba(184,148,26,0.3); }
+
+/* Buttons */
+.rsvp-btn {
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: var(--bg);
+  border-radius: 4px;
+}
+.gift-toggle-btn { border-radius: 4px; }
+.gift-toggle-btn:hover { background: var(--accent); color: var(--bg); }
+.event-map-btn:hover { background: var(--accent); color: var(--bg); }
+.cover-btn { border-radius: 4px; }
+.cover-btn:hover { color: var(--bg); }
+
+/* Music */
+.music-btn { background: var(--accent); color: var(--bg); border-radius: 6px; }
+
+/* Verse */
+.verse-arabic { text-shadow: 0 0 12px rgba(184,148,26,0.15); }
+
+/* Story & Timeline */
+.story-dot { box-shadow: 0 0 0 3px rgba(184,148,26,0.12); border-color: var(--bg); }
+.tl-dot { border-color: var(--bg2); }
+
+/* Footer */
+.ws-footer { border-top-color: rgba(184,148,26,0.08); }
+.footer-couple { text-shadow: 0 0 12px rgba(184,148,26,0.2); }
+
+/* Gallery */
+.gallery-item { border-radius: 6px; }
+
+/* == BG PHOTO: Single couple, dark gold Javanese == */
+.cover-bg-img { opacity: 0.35; filter: grayscale(0.4) sepia(0.25) brightness(0.55); }
+.cover-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(26,21,8,0.35) 0%, rgba(34,28,13,0.5) 50%, rgba(26,21,8,0.65) 100%);
+}
+.hero-bg-img { opacity: 0.3; filter: grayscale(0.35) sepia(0.2) brightness(0.5); }
+.hero-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at center, rgba(26,21,8,0.3) 0%, rgba(26,21,8,0.72) 70%);
+}

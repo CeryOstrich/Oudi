@@ -1,0 +1,94 @@
+﻿/* ================================================================
+   TEMA 05: RUSTIC VINTAGE
+   Aged paper, warm wood tones, nostalgic & timeless feel
+   ================================================================ */
+
+:root {
+  --bg: #f2e8d8;
+  --bg2: #e8dcc8;
+  --surface: rgba(160, 130, 109, 0.06);
+  --border: rgba(160, 130, 109, 0.12);
+  --text: #3a2e24;
+  --text2: #6b5a4d;
+  --text3: #998878;
+  --accent: #a0826d;
+  --accent2: #7a6050;
+  --accent-rgb: 160, 130, 109;
+  --font: 'Cormorant Garamond', Georgia, serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-script: 'Great Vibes', cursive;
+  --radius: 6px;
+  --radius-sm: 4px;
+  --cover-bg: linear-gradient(180deg, #f0e4d0 0%, #e4d4be 50%, #dac8b0 100%);
+  --cover-pattern: url("data:image/svg+xml,%3Csvg width='40' height='40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 0h40v40H0z' fill='none'/%3E%3Cpath d='M0 20h40M20 0v40' stroke='rgba(160,130,109,0.04)' stroke-width='1'/%3E%3C/svg%3E");
+  --nav-bg: rgba(242, 232, 216, 0.93);
+  --nav-border: rgba(160, 130, 109, 0.08);
+  --lightbox-bg: rgba(58, 46, 36, 0.95);
+}
+
+body { background: var(--bg); font-size: 15px; }
+
+/* Vintage paper texture feel */
+.ws-hero {
+  background: linear-gradient(180deg, var(--bg2), var(--bg));
+}
+.ws-couple { background: var(--bg2); }
+.ws-timeline { background: var(--bg2); }
+.ws-footer { background: var(--bg2); border-top-color: rgba(160,130,109,0.1); }
+
+/* Cards — vintage feel */
+.event-card, .story-card, .rsvp-form, .wish-card, .gift-acc {
+  background: rgba(255, 252, 245, 0.8);
+  border: 1px solid rgba(160,130,109,0.1);
+  box-shadow: 0 2px 8px rgba(160,130,109,0.05);
+}
+.cd-box {
+  background: rgba(255, 252, 245, 0.7);
+  border-color: rgba(160,130,109,0.12);
+}
+
+/* Couple */
+.couple-photo {
+  border: 3px solid rgba(160,130,109,0.3);
+  box-shadow: 0 4px 20px rgba(160,130,109,0.1);
+}
+
+/* Buttons — vintage rounded */
+.rsvp-btn { background: var(--accent); color: #f2e8d8; border-radius: 4px; }
+.gift-toggle-btn { border-radius: 4px; }
+.gift-toggle-btn:hover, .event-map-btn:hover { color: #f2e8d8; }
+.cover-btn { border-radius: 4px; }
+.cover-btn:hover { color: #f2e8d8; }
+
+/* Forms */
+.f-group input, .f-group select, .f-group textarea {
+  background: rgba(255,252,245,0.6);
+  border-color: rgba(160,130,109,0.1);
+}
+
+/* Music */
+.music-btn { background: var(--accent); color: #f2e8d8; border-radius: 6px; }
+
+/* Gallery — slight sepia */
+.gallery-item { border-radius: 4px; }
+.gallery-item img { filter: sepia(0.08); }
+.gallery-item:hover img { filter: sepia(0); }
+
+/* Story */
+.story-dot { box-shadow: 0 0 0 3px rgba(160,130,109,0.1); border-color: var(--bg); }
+.tl-dot { border-color: var(--bg2); }
+
+/* Cover ornament */
+.cover-ornament { opacity: 0.3; font-size: 1.2rem; }
+
+/* == BG PHOTO: Single couple, vintage sepia == */
+.cover-bg-img { opacity: 0.28; filter: sepia(0.3) contrast(0.95); }
+.cover-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(245,239,230,0.45) 0%, rgba(212,196,176,0.6) 100%);
+}
+.hero-bg-img { opacity: 0.22; filter: sepia(0.2); }
+.hero-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at center, rgba(240,230,218,0.35) 0%, rgba(245,239,230,0.72) 70%);
+}

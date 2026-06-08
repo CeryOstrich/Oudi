@@ -1,0 +1,215 @@
+﻿/* ================================================================
+   TEMA 01: MINIMALIS MODERN
+   Warm cream, soft gold accent, clean sans-serif, airy whitespace.
+   ================================================================ */
+
+:root {
+  /* ── Colors ── */
+  --bg: #faf8f5;
+  --bg2: #f5f0ea;
+  --surface: rgba(0, 0, 0, 0.02);
+  --border: rgba(0, 0, 0, 0.06);
+  --text: #2c2c2c;
+  --text2: #6b6b6b;
+  --text3: #a0a0a0;
+  --accent: #c9a96e;
+  --accent2: #8b7355;
+  --accent-rgb: 201, 169, 110;
+
+  /* ── Typography ── */
+  --font: 'Poppins', 'Inter', system-ui, sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-script: 'Great Vibes', cursive;
+
+  /* ── Shape ── */
+  --radius: 14px;
+  --radius-sm: 8px;
+
+  /* ── Cover ── */
+  --cover-bg: linear-gradient(180deg, #f5f0e8 0%, #ece4d8 40%, #e8dfd3 100%);
+  --cover-pattern: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 20px,
+    rgba(201, 169, 110, 0.02) 20px,
+    rgba(201, 169, 110, 0.02) 40px
+  );
+
+  /* ── Navigation ── */
+  --nav-bg: rgba(250, 248, 245, 0.92);
+  --nav-border: rgba(0, 0, 0, 0.05);
+
+  /* ── Lightbox ── */
+  --lightbox-bg: rgba(0, 0, 0, 0.92);
+}
+
+/* ── Body ── */
+body {
+  background: var(--bg);
+}
+
+/* ── Cover ── */
+.cover {
+  background: var(--cover-bg);
+}
+.cover-ornament {
+  color: var(--accent);
+  opacity: 0.35;
+  font-size: 1.2rem;
+  letter-spacing: 12px;
+}
+
+/* ── Hero ── */
+.ws-hero {
+  background: linear-gradient(180deg, var(--bg2) 0%, var(--bg) 100%);
+}
+.ws-hero::before {
+  background: radial-gradient(ellipse at 50% 0%, rgba(var(--accent-rgb), 0.05) 0%, transparent 60%);
+}
+
+/* ── Sections ── */
+.ws-greeting {
+  background: var(--bg);
+}
+.ws-couple {
+  background: var(--bg2);
+}
+.ws-timeline {
+  background: var(--bg2);
+}
+.ws-footer {
+  background: var(--bg2);
+  border-top-color: var(--border);
+}
+
+/* ── Cards & Surfaces ── */
+.event-card,
+.story-card,
+.rsvp-form,
+.wish-card,
+.gift-acc {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.03);
+}
+
+/* ── Countdown boxes ── */
+.cd-box {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.03);
+}
+
+/* ── Couple Photos ── */
+.couple-photo {
+  border-color: rgba(var(--accent-rgb), 0.35);
+  box-shadow: 0 4px 24px rgba(var(--accent-rgb), 0.1);
+}
+
+/* ── Forms ── */
+.f-group input,
+.f-group select,
+.f-group textarea {
+  background: rgba(0, 0, 0, 0.02);
+  border-color: rgba(0, 0, 0, 0.08);
+  color: var(--text);
+}
+.f-group input:focus,
+.f-group select:focus,
+.f-group textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(var(--accent-rgb), 0.08);
+}
+
+/* ── Buttons ── */
+.rsvp-btn {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 2px 12px rgba(var(--accent-rgb), 0.25);
+}
+.rsvp-btn:hover {
+  box-shadow: 0 4px 20px rgba(var(--accent-rgb), 0.35);
+}
+.gift-toggle-btn:hover {
+  background: var(--accent);
+  color: #fff;
+}
+.event-map-btn:hover {
+  background: var(--accent);
+  color: #fff;
+}
+.cover-btn:hover {
+  color: #fff;
+}
+
+/* ── Verse ── */
+.verse-arabic {
+  color: var(--accent);
+}
+
+/* ── Maps ── */
+.event-map iframe {
+  filter: grayscale(0.15) contrast(0.95);
+}
+.event-map iframe:hover {
+  filter: none;
+}
+
+/* ── Gallery ── */
+.gallery-item {
+  border-radius: var(--radius);
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.04);
+}
+
+/* ── Music Button ── */
+.music-btn {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 2px 16px rgba(var(--accent-rgb), 0.25);
+}
+
+/* ── Story Timeline ── */
+.story-card {
+  background: #ffffff;
+}
+.story-dot {
+  border-color: var(--bg);
+  box-shadow: 0 0 0 3px rgba(var(--accent-rgb), 0.12);
+}
+.tl-dot {
+  border-color: var(--bg2);
+}
+
+/* ── Toast for light theme ── */
+.toast {
+  color: #fff;
+}
+
+/* ── Scroll animations (slightly softer for minimalis) ── */
+.fade-up {
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* ── Back Link ── */
+.back-link {
+  background: rgba(250, 248, 245, 0.9);
+  border-color: rgba(0, 0, 0, 0.06);
+  color: var(--text3);
+}
+.back-link:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* == BG PHOTO: Single couple, warm cream overlay == */
+.cover-bg-img { opacity: 0.25; filter: sepia(0.08); }
+.cover-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(245,240,232,0.5) 0%, rgba(232,223,211,0.65) 100%);
+}
+.hero-bg-img { opacity: 0.2; filter: sepia(0.05); }
+.hero-bg-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at center, rgba(245,240,232,0.4) 0%, rgba(250,248,245,0.75) 70%);
+}
